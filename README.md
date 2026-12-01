@@ -93,7 +93,7 @@ claude-sonnet-5     86.7     10                8.67
 
 ## Data
 
-`name_that_llm_responses.csv`: the [Name That LLM: Extra API Passages](https://www.kaggle.com/datasets/seyitkaangunes/ntl-extra-api-passages/data) dataset by Seyit Kaan Gunes on Kaggle (updated October 2026), shared under the CC BY 4.0 license. The author sent 1,000 prompts to five Claude models (Fable 5, Opus 5, Opus 4.8, Opus 4.6 and Sonnet 5) and kept the 4,998 responses. One row is one paragraph written by one model. The file was renamed for this repository.
+`Name that LLM Responses.csv`: the [Name That LLM: Extra API Passages](https://www.kaggle.com/datasets/seyitkaangunes/ntl-extra-api-passages/data) dataset by Seyit Kaan Gunes on Kaggle (updated October 2026), shared under the CC BY 4.0 license. The author sent 1,000 prompts to five Claude models (Fable 5, Opus 5, Opus 4.8, Opus 4.6 and Sonnet 5) and kept the 4,998 responses. One row is one paragraph written by one model. The file was renamed for this repository.
 
 `judged_sample.csv`: the 250 passages Sift analyzes (50 prompts, each answered by all five models), with Gemini's `clarity_score` and `wrong_claims` added.
 
