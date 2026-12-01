@@ -95,11 +95,6 @@ claude-sonnet-5     86.7     10                8.67
 
 `judged_sample.csv`: the 250 passages Sift analyzes (50 prompts, each answered by all five models), with Gemini's `clarity_score` and `wrong_claims` added.
 
-## Built with
-
-* Python, pandas and matplotlib, in Google Colab
-* Google Gemini API through the google-genai library: rating each passage's clarity and flagging wrong claims
-
 ## AI Use Disclosure
 
 **I used AI tools:** Yes
