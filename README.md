@@ -1,15 +1,15 @@
-Sift
+#Sift
 A small Python app that helps an educational technology platform choose which Claude model to use for writing student explanations.
 
 A course project for MIST 4600 (Computer Programming in Business) at UGA's Terry College of Business, Fall 2026.
 
 
-Problem
+##Problem
 An educational technology platform, such as Khan Academy, Duolingo or Quizlet, uses AI to write short explanations of concepts for its video lessons, interactive courses and test prep. It has to choose one Claude model for this. The explanation has to be clear for students, factually correct and the right length, and the model has to be affordable at scale. Anthropic offers several Claude models at very different prices, and nothing on their pricing page says which one writes the best explanations for students.
 
 My app, Sift, helps an educational technology platform decide which Claude model to use for student explanations by having an LLM judge rate passages from five Claude models for clarity and accuracy, then comparing their quality, length control and price.
 
-What it does
+##What it does
 The app answers five sub-questions with the data, then puts the answers together into a recommendation.
 
 #	Sub-question	How the app answers it
@@ -22,16 +22,12 @@ Together: the model with the highest overall quality, compared with every altern
 
 Gemini, a model from a different company, is the judge, to avoid Claude grading Claude. To check that it can catch mistakes, I gave it a test passage with two planted errors, and it caught both.
 
-How to run it
-Click Open in Colab above, or open Name_That_LLM_Final_v3.ipynb from this repository in Google Colab.
+##How to run it
+1. Click Open in Colab above, or open Name_That_LLM_Final_v3.ipynb from this repository in Google Colab.
 Choose Runtime → Run all. The whole notebook takes less than a minute.
 The data loads directly from this repository, so there's nothing to download or put in Google Drive. Gemini's scores for the 250 sampled passages are already saved in judged_sample.csv, so no API key is needed to reproduce the results.
 
-Optional, to run the live Gemini check: get a free Gemini API key at aistudio.google.com. In Colab, click the key icon on the left (Secrets), add a secret named GOOGLE_API_KEY with your key as its value, and turn on Notebook access. The notebook then runs the planted-error test with Gemini. To re-judge all 250 passages (about 20 minutes on Gemini's free tier), delete judged_sample.csv from the repository first.
-
-Never type your Gemini key into the notebook: this repository is public.
-
-Example output
+##Example output
 Sub-question 1: Fable 5 was the most precise, with all 50 of its passages within 10% of the target length. Opus 4.6 managed only 35 of 50 (70%):
 
                  avg_pct_off  pct_within_10
