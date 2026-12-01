@@ -33,9 +33,7 @@ Gemini, a model from a different company, is the judge, to avoid Claude grading 
 1. Click **Open in Colab** above, or open `edtech_aigenerate_picker.ipynb` from this repository in Google Colab.
 2. Download `Name that LLM Responses.csv` and `judged_sample.csv` from this repository and put both in your Google Drive, in the same folder.
 3. Get a free Gemini API key at aistudio.google.com (use a personal Gmail account). In Colab, click the key icon on the left (Secrets), add a secret named `GOOGLE_API_KEY` with your key as its value, and turn on Notebook access.
-4. Choose **Runtime → Run all**. Allow access to Google Drive when Colab asks. Because Gemini's scores are already saved in `judged_sample.csv`, the notebook loads them instead of judging all 250 passages again, and runs in about a minute.
-
-Never type your Gemini key into the notebook: this repository is public.
+4. Choose **Runtime → Run all**. Allow access to Google Drive when Colab asks. Because Gemini's scores are already saved in `judged_sample.csv`, the notebook loads them instead of judging all 250 passages again which takes 20 minutes, and instead runs in about a minute. Never type your Gemini key into the notebook.
 
 ## Example output
 
@@ -108,14 +106,13 @@ claude-sonnet-5     86.7     10                8.67
 
 **Tools:** Claude
 
-**What I asked:** for feedback on my proposal and help choosing my sub-questions; to draft and debug the notebook's code for sub-questions 2–5, including the Gemini judge; to reorganize the code into one function per sub-question and a class; to make the notebook run from GitHub without my API key; and to help draft this README.
+**What I asked:** I used Claude to draft the code for my notebook and text cells for the setup and sub-questions. I also used Claude to brainstorm an effective way to use a class and objects.
 
-**What I added, changed, or fixed in the AI's output:** *(edit to match what you did, e.g.: switched the judge to Gemini using my own Gemini setup code from class; found that the subject column was named `domain` and fixed the code; slowed the requests down after hitting Gemini's free-tier limit; tested the judge with planted errors; checked every result against the data)*
+**What I added, changed, or fixed in the AI's output:** I chose the user, the decision, found the data, and drafted the project proposal and questions. I also drafted how to use an outside source (Gemini LLM), and then used Claude to execute the code. I altered Claude's code because it was overcomplicating relatively simple code. 
 
-**What I designed and wrote entirely myself:** *(edit to match what you did, e.g.: the project idea, the user and the decision, the choice of dataset, and the recommendation)*
+**What I designed and wrote entirely myself:** I wrote the project proposal, including the idea, user and decision, sourcing the data, and drafting the sub-questions. I also came up with the idea to use a Gemini LLM to judge the clarity and accuracy of the passages, and created two extra columns. 
 
-**I understand every line of code I am submitting:** *(Yes, only once you've gone through every line)*
+**I understand every line of code I am submitting:** Yes
 
 ## Author
-
-*(Your name)*
+Gigi Patterson 
