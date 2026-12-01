@@ -4,7 +4,7 @@ A small Python app that helps an educational technology platform choose which Cl
 
 A course project for MIST 4600 (Computer Programming in Business) at UGA's Terry College of Business, Fall 2026.
 
-[![Open In Colab] (https://colab.research.google.com/github/gigipatterson/steam-front-page-picker/blob/main/edtech_aigenerate_picker.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gigipatterson/steam-front-page-picker/blob/main/edtech_aigenerate_picker.ipynb)
 
 ## Problem
 
