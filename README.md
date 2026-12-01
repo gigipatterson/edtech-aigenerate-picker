@@ -1,4 +1,4 @@
-# Sift
+# Sift App: Edtech Platform Claude Model Picker
 
 A small Python app that helps an educational technology platform choose which Claude model to use for writing student explanations.
 
