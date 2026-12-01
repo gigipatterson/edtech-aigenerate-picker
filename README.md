@@ -1,5 +1,8 @@
 # Sift App: Edtech Platform Claude Model Picker
 
+#Link to Sift App: https://sift-edtech.streamlit.app/
+Users are able to adjust their priorities when picking a Claude model and the recommendation changes according to subject matter, price, clarity, and accuracy. 
+
 A small Python app that helps an educational technology platform choose which Claude model to use for writing student explanations.
 
 A course project for MIST 4600 (Computer Programming in Business) at UGA's Terry College of Business, Fall 2026.
