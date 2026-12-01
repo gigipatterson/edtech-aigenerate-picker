@@ -30,12 +30,10 @@ Gemini, a model from a different company, is the judge, to avoid Claude grading 
 
 ## How to run it
 
-1. Click **Open in Colab** above, or open `Name_That_LLM_Final_v3.ipynb` from this repository in Google Colab.
-2. Choose **Runtime → Run all**. The whole notebook takes less than a minute.
-
-The data loads directly from this repository, so there's nothing to download or put in Google Drive. Gemini's scores for the 250 sampled passages are already saved in `judged_sample.csv`, so **no API key is needed** to reproduce the results.
-
-**Optional, to run the live Gemini check:** get a free Gemini API key at aistudio.google.com. In Colab, click the key icon on the left (Secrets), add a secret named `GOOGLE_API_KEY` with your key as its value, and turn on Notebook access. The notebook then runs the planted-error test with Gemini. To re-judge all 250 passages (about 20 minutes on Gemini's free tier), delete `judged_sample.csv` from the repository first.
+1. Click **Open in Colab** above, or open `edtech_aigenerate_picker.ipynb` from this repository in Google Colab.
+2. Download `Name that LLM Responses.csv` and `judged_sample.csv` from this repository and put both in your Google Drive, in the same folder.
+3. Get a free Gemini API key at aistudio.google.com (use a personal Gmail account). In Colab, click the key icon on the left (Secrets), add a secret named `GOOGLE_API_KEY` with your key as its value, and turn on Notebook access.
+4. Choose **Runtime → Run all**. Allow access to Google Drive when Colab asks. Because Gemini's scores are already saved in `judged_sample.csv`, the notebook loads them instead of judging all 250 passages again, and runs in about a minute.
 
 Never type your Gemini key into the notebook: this repository is public.
 
